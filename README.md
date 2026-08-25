@@ -52,10 +52,10 @@ sh scripts/setup.sh
 
 ```bash
 # Windows（目录 junction，与源同步）
-cmd //c mklink /J "C:\Users\<你>\.claude\skills\harvesttext" "C:\<本仓库路径>"
+cmd //c mklink /J "C:\Users\jefee\.claude\skills\harvesttext" "C:\Users\jefee\Downloads\harvesttext-skill"
 ```
 
-或作为 plugin：`/plugin marketplace add <本仓库路径>` 后安装。
+或作为 plugin：`/plugin marketplace add https://github.com/jefeerzhang/harvesttext-skill` 后安装。
 
 ## 使用示例
 
