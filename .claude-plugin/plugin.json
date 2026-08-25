@@ -1,0 +1,22 @@
+{
+  "name": "harvesttext",
+  "version": "0.1.0",
+  "description": "中文文本挖掘技能：清洗、分词、实体链接、情感分析、关键词/摘要、新词发现。封装 HarvestText（无监督/弱监督，无需标注数据）。",
+  "author": {
+    "name": "张剑",
+    "url": "https://jefeerzhang.github.io"
+  },
+  "homepage": "https://github.com/jefeerzhang",
+  "repository": "https://github.com/jefeerzhang/harvesttext-skill",
+  "license": "MIT",
+  "keywords": [
+    "nlp",
+    "chinese",
+    "text-mining",
+    "sentiment",
+    "entity-linking"
+  ],
+  "skills": [
+    "./"
+  ]
+}

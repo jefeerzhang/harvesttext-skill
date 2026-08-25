@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Env / OS
+.env
+.DS_Store
+Thumbs.db
+
+# Test / tooling
+.pytest_cache/
+.coverage
+htmlcov/

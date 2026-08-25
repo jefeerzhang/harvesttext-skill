@@ -1,0 +1,21 @@
+{
+  "name": "harvesttext",
+  "owner": {
+    "name": "张剑",
+    "url": "https://jefeerzhang.github.io"
+  },
+  "description": "中文文本挖掘技能（HarvestText 封装）。",
+  "plugins": [
+    {
+      "name": "harvesttext",
+      "source": "./",
+      "description": "中文文本挖掘：清洗、分词、实体链接、情感分析、关键词/摘要、新词发现。",
+      "category": "research",
+      "keywords": [
+        "nlp",
+        "chinese",
+        "text-mining"
+      ]
+    }
+  ]
+}
